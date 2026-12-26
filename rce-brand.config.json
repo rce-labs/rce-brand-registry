@@ -1,0 +1,73 @@
+{
+  "studioName": "RCE-Labs",
+  "tagline": "Thoughtful, privacy-first tools: zero clutter, built to last",
+  "bio": "Twenty-plus years of hands-on engineering and practical experimentation, shaped into focused utilities. Nothing bloated, nothing noisy—just software built to respect your privacy from the ground up.",
+  "contactEmail": "reach.rcelabs@gmail.com",
+  "defaultPortfolioUrl": "https://github.com/rce-labs",
+  "socials": {
+    "linkedin": "",
+    "instagram": "",
+    "facebook": "",
+    "github": "https://github.com/rce-labs",
+    "portfolio": ""
+  },
+  "colors": {
+    "ink": "#1E293B",
+    "light": "#F8FAFC",
+    "dark": "#0F172A",
+    "warmAmber": "#D97706",
+    "brightGold": "#F59E0B",
+    "privacyTeal": "#0D9488"
+  },
+  "fonts": {
+    "sans": "\"Plus Jakarta Sans\", system-ui, sans-serif",
+    "mono": "\"JetBrains Mono\", monospace"
+  },
+  "projects": [
+    {
+      "id": "rce-app",
+      "name": "RCE App",
+      "summary": "Commercial Platform",
+      "status": "upcoming",
+      "url": "",
+      "repoUrl": "",
+      "visibleInModal": false
+    },
+    {
+      "id": "swarna-rajatha-tracker-web",
+      "name": "Swarna Rajatha",
+      "summary": "Live Gold and Silver Bullion & Jeweller Tracker.",
+      "status": "live",
+      "url": "https://swarna-rajatha-tracker-web.vercel.app",
+      "repoUrl": "",
+      "visibleInModal": true
+    },
+    {
+      "id": "smriti-vault",
+      "name": "Smriti Vault",
+      "summary": "Private Group Photo Vault & On-Device Culler.",
+      "status": "live",
+      "url": "https://smriti-vault.vercel.app",
+      "repoUrl": "",
+      "visibleInModal": true
+    },
+    {
+      "id": "namma-commute",
+      "name": "Namma Commute",
+      "summary": "Live civic transit & commuter companion.",
+      "status": "upcoming",
+      "url": "",
+      "repoUrl": "https://github.com/rce-labs/namma-commute",
+      "visibleInModal": false
+    },
+    {
+      "id": "tirtha-sutra",
+      "name": "Tirtha Sutra",
+      "summary": "Your Sacred Journeys. Our Precise Plans.",
+      "status": "in-development",
+      "url": "",
+      "repoUrl": "",
+      "visibleInModal": false
+    }
+  ]
+}
