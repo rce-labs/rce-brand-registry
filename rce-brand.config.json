@@ -1,14 +1,14 @@
 {
-  "studioName": "RCE-Labs",
+  "studioName": "RCE Studio",
   "tagline": "Thoughtful, privacy-first tools: zero clutter, built to last",
   "bio": "Twenty-plus years of hands-on engineering and practical experimentation, shaped into focused utilities. Nothing bloated, nothing noisy—just software built to respect your privacy from the ground up.",
-  "contactEmail": "reach.rcelabs@gmail.com",
-  "defaultPortfolioUrl": "https://github.com/rce-labs",
+  "contactEmail": "hello@rcestudio.app",
+  "defaultPortfolioUrl": "https://github.com/rce-studio",
   "socials": {
     "linkedin": "",
     "instagram": "",
     "facebook": "",
-    "github": "https://github.com/rce-labs",
+    "github": "https://github.com/rce-studio",
     "portfolio": ""
   },
   "colors": {
@@ -34,11 +34,11 @@
       "visibleInModal": false
     },
     {
-      "id": "swarna-rajatha-tracker-web",
+      "id": "swarna-rajatha",
       "name": "Swarna Rajatha",
       "summary": "Live Gold and Silver Bullion & Jeweller Tracker.",
       "status": "live",
-      "url": "https://swarna-rajatha-tracker-web.vercel.app",
+      "url": "https://swarna-rajatha.rcestudio.app",
       "repoUrl": "",
       "visibleInModal": true
     },
@@ -47,7 +47,7 @@
       "name": "Smriti Vault",
       "summary": "Private Group Photo Vault & On-Device Culler.",
       "status": "live",
-      "url": "https://smriti-vault.vercel.app",
+      "url": "https://smriti-vault.rcestudio.app",
       "repoUrl": "",
       "visibleInModal": true
     },
@@ -57,7 +57,7 @@
       "summary": "Live civic transit & commuter companion.",
       "status": "upcoming",
       "url": "",
-      "repoUrl": "https://github.com/rce-labs/namma-commute",
+      "repoUrl": "https://github.com/rce-studio/namma-commute",
       "visibleInModal": false
     },
     {
